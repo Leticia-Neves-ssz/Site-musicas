@@ -1,0 +1,121 @@
+body{
+    background-color: black;
+}
+h1{
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+div.quadro1{
+    background-color: black;
+    width: 300px;
+    height: 350px;
+    color: white;
+    display: flex;  
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+div.quadro2{
+    background-color: black;
+    width: 300px;
+    height: 350px;
+    color: white;
+    display: flex; 
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+div.quadro3{
+    background-color: black;
+    width: 300px;
+    height: 350px;
+    color: white;
+    display: flex; 
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+div.quadro4{
+    background-color: black;
+    width: 300px;
+    height: 350px;
+    color: white;
+    display: flex; 
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+div.quadro5{
+    background-color: black;
+    width: 300px;
+    height: 350px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+div.quadro6{
+    background-color: black;
+    width: 300px;
+    height: 350px;
+    color: white;
+    display: flex;  
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+.container{
+    display:flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    width: 100%;
+}
+.musica{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap:10px;
+}
+.quadro {
+    position: relative;
+    width: 300px;
+    height: 200px;
+    overflow: hidden;
+}
+
+.quadro img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.quadro span {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    color: white;
+    font-size: 24px;
+}
+.mexendo {
+    display: inline-block;
+    animation: balancar 1.2s infinite alternate;
+}
+
+@keyframes balancar {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(50px);
+    }
+}
+.imagem {
+  width: 300px;
+  height: 300px;
+}
